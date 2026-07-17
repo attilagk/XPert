@@ -8,7 +8,7 @@ from torch.cuda.amp import autocast
 import matplotlib.pyplot as plt
 from torch.utils.data import DataLoader
 import scanpy as sc
-import tqdm
+from tqdm import tqdm
 from unimol_tools import UniMolRepr
 
 from metrics import get_metrics_new, get_metrics_infer
